@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cing House – Quản lý</title>
+<link rel="manifest" href="manifest-ql.json">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" type="image/png" href="favicon.png">
+<meta name="apple-mobile-web-app-title" content="Cing House – Quản lý">
+<meta name="theme-color" content="#FB94A5">
+<style>
+*{box-sizing:border-box}body{margin:0;font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#FFF8F9;color:#1A1A1A}
+.w{max-width:460px;margin:0 auto;padding:28px 18px;text-align:center}
+img.l{width:110px;height:110px;border-radius:24px;box-shadow:0 4px 18px rgba(200,64,95,.18)}
+h1{font-size:22px;margin:14px 0 4px}.m{color:#6E5A5F;font-size:14px}
+a.b{display:block;margin:18px 0;padding:14px;border-radius:14px;background:#C8405F;color:#fff;text-decoration:none;font-weight:700;font-size:18px}
+.c{text-align:left;background:#fff;border:1px solid #F3D9DF;border-radius:14px;padding:14px 16px;margin-top:14px}
+.c h2{font-size:16px;margin:0 0 6px}.c ol{margin:0;padding-left:20px}.c li{margin:4px 0}
+#auto{display:none}
+</style></head><body><div class="w">
+<img class="l" src="icon-192.png" alt="Cing House">
+<h1>Cing House – Quản lý</h1>
+<div class="m" id="msg">Đang mở app…</div>
+<a class="b" id="go" href="https://script.google.com/macros/s/AKfycbyarj819z2Te7vdTz_zeGFeq3czV9iatqgXAPWlCW6sAWE6WnhOK11MQzhtqYHGxnBJTg/exec?v=ql">Mở Cing House – Quản lý</a>
+<div class="c" id="ios"><h2>📱 iPhone – thêm icon ra màn hình chính</h2><ol>
+<li>Mở trang này bằng <b>Safari</b>.</li>
+<li>Bấm nút <b>Chia sẻ</b> (ô vuông có mũi tên ↑) ở thanh dưới.</li>
+<li>Chọn <b>Thêm vào MH chính</b> → <b>Thêm</b>.</li></ol></div>
+<div class="c" id="and"><h2>🤖 Android – thêm icon ra màn hình chính</h2><ol>
+<li>Mở trang này bằng <b>Chrome</b>.</li>
+<li>Bấm <b>⋮</b> (góc trên bên phải).</li>
+<li>Chọn <b>Thêm vào màn hình chính</b> → <b>Thêm</b>.</li></ol></div>
+<p class="m">Sau đó chỉ cần chạm icon Cing House trên điện thoại là vào thẳng app.</p>
+</div>
+<script>
+var U="https://script.google.com/macros/s/AKfycbyarj819z2Te7vdTz_zeGFeq3czV9iatqgXAPWlCW6sAWE6WnhOK11MQzhtqYHGxnBJTg/exec?v=ql";
+var ua=navigator.userAgent, ios=/iPhone|iPad|iPod/.test(ua), and=/Android/.test(ua);
+if(ios)document.getElementById('and').style.display='none';
+if(and)document.getElementById('ios').style.display='none';
+// Link có ?cai → hiện hướng dẫn rồi xoá ?cai khỏi địa chỉ (để icon lưu đúng link vào thẳng app). Không có ?cai → vào thẳng app.
+if(location.search.indexOf('cai')<0){location.replace(U);}
+else{document.getElementById('msg').textContent='Làm theo hướng dẫn bên dưới để thêm icon Cing House ra màn hình chính.';try{history.replaceState(null,'',location.pathname);}catch(e){}}
+</script></body></html>
